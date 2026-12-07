@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,10 +8,8 @@
   <title>YASAKARSA — Jasa Bangun Rumah, Villa &amp; Hotel</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
   <style>
     /* ==========================================================================
        YASAKARSA — Design & Build
@@ -307,25 +306,21 @@
     .hero-overlay-left {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        90deg,
-        #faf8f4 0%,
-        rgba(250, 248, 244, 0.96) 30%,
-        rgba(250, 248, 244, 0.55) 45%,
-        rgba(250, 248, 244, 0) 58%
-      );
+      background: linear-gradient(90deg,
+          #faf8f4 0%,
+          rgba(250, 248, 244, 0.96) 30%,
+          rgba(250, 248, 244, 0.55) 45%,
+          rgba(250, 248, 244, 0) 58%);
     }
 
     .hero-overlay-bottom {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        180deg,
-        rgba(250, 248, 244, 0.35) 0%,
-        transparent 18%,
-        transparent 84%,
-        rgba(250, 248, 244, 0.9) 100%
-      );
+      background: linear-gradient(180deg,
+          rgba(250, 248, 244, 0.35) 0%,
+          transparent 18%,
+          transparent 84%,
+          rgba(250, 248, 244, 0.9) 100%);
     }
 
     /* ==========================================================================
@@ -362,11 +357,30 @@
       animation: particleFloat 6s ease-in-out infinite;
     }
 
-    .svg-particle.p1 { animation-delay: 0s; animation-duration: 6.5s; }
-    .svg-particle.p2 { animation-delay: -1.8s; animation-duration: 7.5s; }
-    .svg-particle.p3 { animation-delay: -3.2s; animation-duration: 6s; }
-    .svg-particle.p4 { animation-delay: -4.5s; animation-duration: 8s; }
-    .svg-particle.p5 { animation-delay: -2.4s; animation-duration: 7s; }
+    .svg-particle.p1 {
+      animation-delay: 0s;
+      animation-duration: 6.5s;
+    }
+
+    .svg-particle.p2 {
+      animation-delay: -1.8s;
+      animation-duration: 7.5s;
+    }
+
+    .svg-particle.p3 {
+      animation-delay: -3.2s;
+      animation-duration: 6s;
+    }
+
+    .svg-particle.p4 {
+      animation-delay: -4.5s;
+      animation-duration: 8s;
+    }
+
+    .svg-particle.p5 {
+      animation-delay: -2.4s;
+      animation-duration: 7s;
+    }
 
     /* 3-Building Construction Cycle: Rumah -> Villa -> Hotel (12s loop) */
     .bldg-stage {
@@ -392,43 +406,56 @@
         opacity: 0;
         transform: translateY(14px) scaleY(0.9);
       }
+
       8% {
         opacity: 1;
         transform: translateY(0px) scaleY(1);
       }
+
       30% {
         opacity: 1;
         transform: translateY(0px) scaleY(1);
       }
-      37%, 100% {
+
+      37%,
+      100% {
         opacity: 0;
         transform: translateY(-6px) scaleY(0.98);
       }
     }
 
     @keyframes craneSway {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: rotate(0deg);
       }
+
       50% {
         transform: rotate(-2.2deg);
       }
     }
 
     @keyframes floatPavilion {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: translateY(0px);
       }
+
       50% {
         transform: translateY(-8px);
       }
     }
 
     @keyframes shadowPulse {
-      0%, 100% {
+
+      0%,
+      100% {
         opacity: 0.32;
         transform: scale(1);
       }
+
       50% {
         opacity: 0.2;
         transform: scale(0.95);
@@ -436,37 +463,49 @@
     }
 
     @keyframes windowBreathe {
-      0%, 100% {
+
+      0%,
+      100% {
         opacity: 0.88;
       }
+
       50% {
         opacity: 1;
       }
     }
 
     @keyframes waterShimmer {
-      0%, 100% {
+
+      0%,
+      100% {
         fill-opacity: 0.32;
       }
+
       50% {
         fill-opacity: 0.62;
       }
     }
 
     @keyframes glowPulse {
-      0%, 100% {
+
+      0%,
+      100% {
         opacity: 0.85;
       }
+
       50% {
         opacity: 1;
       }
     }
 
     @keyframes particleFloat {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: translateY(8px);
         opacity: 0.15;
       }
+
       50% {
         transform: translateY(-14px);
         opacity: 0.65;
@@ -479,26 +518,44 @@
         opacity: 0;
         transform: translateY(18px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
       }
     }
 
-    .hero-content .hero-badge { animation: heroReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both; }
-    .hero-content .hero-title { animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; }
-    .hero-content .hero-subtitle { animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both; }
-    .hero-content .hero-actions { animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both; }
-    .hero-content .hero-stats { animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.56s both; }
+    .hero-content .hero-badge {
+      animation: heroReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+    }
+
+    .hero-content .hero-title {
+      animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+    }
+
+    .hero-content .hero-subtitle {
+      animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+    }
+
+    .hero-content .hero-actions {
+      animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both;
+    }
+
+    .hero-content .hero-stats {
+      animation: heroReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.56s both;
+    }
 
     .floating-card {
       animation: heroReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.5s both, floatCard 6s ease-in-out 1.4s infinite;
     }
 
     @keyframes floatCard {
-      0%, 100% {
+
+      0%,
+      100% {
         transform: translateY(0px);
       }
+
       50% {
         transform: translateY(-8px);
       }
@@ -508,20 +565,34 @@
       0% {
         box-shadow: 0 0 0 0 rgba(229, 169, 59, 0.55);
       }
+
       70% {
         box-shadow: 0 0 0 12px rgba(229, 169, 59, 0);
       }
+
       100% {
         box-shadow: 0 0 0 0 rgba(229, 169, 59, 0);
       }
     }
 
-    .hero-services-bar .service-card:nth-child(1) { animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both; }
-    .hero-services-bar .service-card:nth-child(2) { animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.77s both; }
-    .hero-services-bar .service-card:nth-child(3) { animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.89s both; }
-    .hero-services-bar .service-card:nth-child(4) { animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1.01s both; }
+    .hero-services-bar .service-card:nth-child(1) {
+      animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both;
+    }
+
+    .hero-services-bar .service-card:nth-child(2) {
+      animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.77s both;
+    }
+
+    .hero-services-bar .service-card:nth-child(3) {
+      animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.89s both;
+    }
+
+    .hero-services-bar .service-card:nth-child(4) {
+      animation: heroReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1.01s both;
+    }
 
     @media (prefers-reduced-motion: reduce) {
+
       .svg-pavilion,
       .svg-shadow,
       .svg-crane-arm,
@@ -782,18 +853,33 @@
     }
 
     @keyframes countProjects {
-      from { --num-projects: 0; }
-      to { --num-projects: 250; }
+      from {
+        --num-projects: 0;
+      }
+
+      to {
+        --num-projects: 250;
+      }
     }
 
     @keyframes countClients {
-      from { --num-clients: 0; }
-      to { --num-clients: 120; }
+      from {
+        --num-clients: 0;
+      }
+
+      to {
+        --num-clients: 120;
+      }
     }
 
     @keyframes countAwards {
-      from { --num-awards: 0; }
-      to { --num-awards: 15; }
+      from {
+        --num-awards: 0;
+      }
+
+      to {
+        --num-awards: 15;
+      }
     }
 
     .stat-label {
@@ -941,25 +1027,55 @@
     }
 
     @keyframes iconArchRise {
-      0% { transform: translateY(3px) scale(0.95); }
-      50% { transform: translateY(-2px) scale(1.04); }
-      100% { transform: translateY(0) scale(1); }
+      0% {
+        transform: translateY(3px) scale(0.95);
+      }
+
+      50% {
+        transform: translateY(-2px) scale(1.04);
+      }
+
+      100% {
+        transform: translateY(0) scale(1);
+      }
     }
 
     @keyframes iconLampSwing {
-      0%, 100% { transform: rotate(0deg); }
-      25% { transform: rotate(8deg); }
-      75% { transform: rotate(-8deg); }
+
+      0%,
+      100% {
+        transform: rotate(0deg);
+      }
+
+      25% {
+        transform: rotate(8deg);
+      }
+
+      75% {
+        transform: rotate(-8deg);
+      }
     }
 
     @keyframes iconClockSpin {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
     }
 
     @keyframes iconCubeFloat {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      50% { transform: translateY(-2px) rotate(6deg); }
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-2px) rotate(6deg);
+      }
     }
 
     .service-text h2 {
@@ -1094,33 +1210,33 @@
     }
 
     /* Active / Hover Menu Highlight */
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked ~ .services-menu label[for="srv-1"],
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked ~ .services-menu label[for="srv-2"],
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked ~ .services-menu label[for="srv-3"],
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked ~ .services-menu label[for="srv-4"],
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked~.services-menu label[for="srv-1"],
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked~.services-menu label[for="srv-2"],
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked~.services-menu label[for="srv-3"],
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked~.services-menu label[for="srv-4"],
     .service-menu-item:hover {
       background: #ffffff;
       border-color: rgba(201, 142, 36, 0.42);
       box-shadow: 0 14px 32px rgba(201, 142, 36, 0.12);
     }
 
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked ~ .services-menu label[for="srv-1"] .srv-num,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked ~ .services-menu label[for="srv-2"] .srv-num,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked ~ .services-menu label[for="srv-3"] .srv-num,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked ~ .services-menu label[for="srv-4"] .srv-num,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked~.services-menu label[for="srv-1"] .srv-num,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked~.services-menu label[for="srv-2"] .srv-num,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked~.services-menu label[for="srv-3"] .srv-num,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked~.services-menu label[for="srv-4"] .srv-num,
     .service-menu-item:hover .srv-num,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked ~ .services-menu label[for="srv-1"] h3,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked ~ .services-menu label[for="srv-2"] h3,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked ~ .services-menu label[for="srv-3"] h3,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked ~ .services-menu label[for="srv-4"] h3,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked~.services-menu label[for="srv-1"] h3,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked~.services-menu label[for="srv-2"] h3,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked~.services-menu label[for="srv-3"] h3,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked~.services-menu label[for="srv-4"] h3,
     .service-menu-item:hover h3 {
       color: var(--gold-dark);
     }
 
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked ~ .services-menu label[for="srv-1"] .srv-arrow,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked ~ .services-menu label[for="srv-2"] .srv-arrow,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked ~ .services-menu label[for="srv-3"] .srv-arrow,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked ~ .services-menu label[for="srv-4"] .srv-arrow,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked~.services-menu label[for="srv-1"] .srv-arrow,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked~.services-menu label[for="srv-2"] .srv-arrow,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked~.services-menu label[for="srv-3"] .srv-arrow,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked~.services-menu label[for="srv-4"] .srv-arrow,
     .service-menu-item:hover .srv-arrow {
       opacity: 1;
       color: var(--gold-primary);
@@ -1193,10 +1309,10 @@
     }
 
     /* Show Preview on Checked (when not hovering) OR on Menu Hover */
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked ~ .services-preview .preview-1,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked ~ .services-preview .preview-2,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked ~ .services-preview .preview-3,
-    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked ~ .services-preview .preview-4,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-1:checked~.services-preview .preview-1,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-2:checked~.services-preview .preview-2,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-3:checked~.services-preview .preview-3,
+    .services-interactive:not(:has(.service-menu-item:hover)) #srv-4:checked~.services-preview .preview-4,
     .services-interactive:has(.service-menu-item[for="srv-1"]:hover) .services-preview .preview-1,
     .services-interactive:has(.service-menu-item[for="srv-2"]:hover) .services-preview .preview-2,
     .services-interactive:has(.service-menu-item[for="srv-3"]:hover) .services-preview .preview-3,
@@ -1266,11 +1382,11 @@
       background: #ffffff;
     }
 
-    #proj-all:checked ~ .projects-header-row label[for="proj-all"],
-    #proj-rumah:checked ~ .projects-header-row label[for="proj-rumah"],
-    #proj-villa:checked ~ .projects-header-row label[for="proj-villa"],
-    #proj-hotel:checked ~ .projects-header-row label[for="proj-hotel"],
-    #proj-renovasi:checked ~ .projects-header-row label[for="proj-renovasi"] {
+    #proj-all:checked~.projects-header-row label[for="proj-all"],
+    #proj-rumah:checked~.projects-header-row label[for="proj-rumah"],
+    #proj-villa:checked~.projects-header-row label[for="proj-villa"],
+    #proj-hotel:checked~.projects-header-row label[for="proj-hotel"],
+    #proj-renovasi:checked~.projects-header-row label[for="proj-renovasi"] {
       background: var(--bg-dark-accent);
       color: #ffffff;
       border-color: var(--bg-dark-accent);
@@ -1302,7 +1418,7 @@
       box-shadow: 0 22px 48px rgba(184, 122, 20, 0.12);
     }
 
-    #proj-all:checked ~ .projects-grid .project-card.featured {
+    #proj-all:checked~.projects-grid .project-card.featured {
       grid-column: span 2;
     }
 
@@ -1313,7 +1429,7 @@
       background: #e9e3d7;
     }
 
-    #proj-all:checked ~ .projects-grid .project-card.featured .project-media {
+    #proj-all:checked~.projects-grid .project-card.featured .project-media {
       height: 310px;
     }
 
@@ -1398,10 +1514,10 @@
     }
 
     /* Pure CSS Category Filtering */
-    #proj-rumah:checked ~ .projects-grid .project-card:not([data-cat="rumah"]),
-    #proj-villa:checked ~ .projects-grid .project-card:not([data-cat="villa"]),
-    #proj-hotel:checked ~ .projects-grid .project-card:not([data-cat="hotel"]),
-    #proj-renovasi:checked ~ .projects-grid .project-card:not([data-cat="renovasi"]) {
+    #proj-rumah:checked~.projects-grid .project-card:not([data-cat="rumah"]),
+    #proj-villa:checked~.projects-grid .project-card:not([data-cat="villa"]),
+    #proj-hotel:checked~.projects-grid .project-card:not([data-cat="hotel"]),
+    #proj-renovasi:checked~.projects-grid .project-card:not([data-cat="renovasi"]) {
       display: none;
     }
 
@@ -1610,28 +1726,49 @@
     }
 
     .process-step:nth-child(1) .process-node,
-    .process-step:nth-child(1) .process-node::after { animation-delay: 0s; }
+    .process-step:nth-child(1) .process-node::after {
+      animation-delay: 0s;
+    }
+
     .process-step:nth-child(2) .process-node,
-    .process-step:nth-child(2) .process-node::after { animation-delay: 2s; }
+    .process-step:nth-child(2) .process-node::after {
+      animation-delay: 2s;
+    }
+
     .process-step:nth-child(3) .process-node,
-    .process-step:nth-child(3) .process-node::after { animation-delay: 4s; }
+    .process-step:nth-child(3) .process-node::after {
+      animation-delay: 4s;
+    }
+
     .process-step:nth-child(4) .process-node,
-    .process-step:nth-child(4) .process-node::after { animation-delay: 6s; }
+    .process-step:nth-child(4) .process-node::after {
+      animation-delay: 6s;
+    }
 
     @keyframes dotBlink {
-      0%, 26%, 100% {
+
+      0%,
+      26%,
+      100% {
         background: #e6d5b8;
         border-color: rgba(184, 122, 20, 0.55);
         transform: scale(1);
         box-shadow: 0 0 0 5px var(--bg-primary);
       }
-      4%, 10%, 16%, 21% {
+
+      4%,
+      10%,
+      16%,
+      21% {
         background: var(--gold-light);
         border-color: var(--gold-dark);
         transform: scale(1.22);
         box-shadow: 0 0 0 5px var(--bg-primary), 0 0 14px rgba(229, 169, 59, 0.7);
       }
-      7%, 13%, 18.5% {
+
+      7%,
+      13%,
+      18.5% {
         background: var(--gold-primary);
         border-color: var(--gold-light);
         transform: scale(1.06);
@@ -1640,19 +1777,48 @@
     }
 
     @keyframes dotRipple {
-      0%, 26%, 100% { opacity: 0; transform: scale(0.7); }
-      4% { opacity: 0.85; transform: scale(0.9); }
-      18% { opacity: 0; transform: scale(1.9); }
+
+      0%,
+      26%,
+      100% {
+        opacity: 0;
+        transform: scale(0.7);
+      }
+
+      4% {
+        opacity: 0.85;
+        transform: scale(0.9);
+      }
+
+      18% {
+        opacity: 0;
+        transform: scale(1.9);
+      }
     }
 
     @keyframes snakeFade {
-      0%, 25%, 100% { opacity: 0; }
-      3%, 21% { opacity: 1; }
+
+      0%,
+      25%,
+      100% {
+        opacity: 0;
+      }
+
+      3%,
+      21% {
+        opacity: 1;
+      }
     }
 
     @keyframes snakeOrbit {
-      0% { transform: translate(-50%, -50%) rotate(0deg); }
-      25%, 100% { transform: translate(-50%, -50%) rotate(360deg); }
+      0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+      }
+
+      25%,
+      100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+      }
     }
 
     .process-card {
@@ -1692,27 +1858,36 @@
       left: 50%;
       width: 220%;
       height: 220%;
-      background: conic-gradient(
-        from 0deg,
-        transparent 0deg 255deg,
-        rgba(229, 169, 59, 0.2) 280deg,
-        var(--gold-primary) 318deg,
-        #fff4d2 346deg,
-        var(--gold-light) 356deg,
-        transparent 360deg
-      );
+      background: conic-gradient(from 0deg,
+          transparent 0deg 255deg,
+          rgba(229, 169, 59, 0.2) 280deg,
+          var(--gold-primary) 318deg,
+          #fff4d2 346deg,
+          var(--gold-light) 356deg,
+          transparent 360deg);
       transform: translate(-50%, -50%) rotate(0deg);
       animation: snakeOrbit 8s linear infinite;
     }
 
     .process-step:nth-child(1) .process-snake,
-    .process-step:nth-child(1) .process-snake::before { animation-delay: 0s; }
+    .process-step:nth-child(1) .process-snake::before {
+      animation-delay: 0s;
+    }
+
     .process-step:nth-child(2) .process-snake,
-    .process-step:nth-child(2) .process-snake::before { animation-delay: 2s; }
+    .process-step:nth-child(2) .process-snake::before {
+      animation-delay: 2s;
+    }
+
     .process-step:nth-child(3) .process-snake,
-    .process-step:nth-child(3) .process-snake::before { animation-delay: 4s; }
+    .process-step:nth-child(3) .process-snake::before {
+      animation-delay: 4s;
+    }
+
     .process-step:nth-child(4) .process-snake,
-    .process-step:nth-child(4) .process-snake::before { animation-delay: 6s; }
+    .process-step:nth-child(4) .process-snake::before {
+      animation-delay: 6s;
+    }
 
     .process-card::after {
       content: attr(data-step);
@@ -1730,7 +1905,7 @@
       transition: color var(--transition), transform var(--transition);
     }
 
-    .process-card > *:not(.process-snake) {
+    .process-card>*:not(.process-snake) {
       position: relative;
       z-index: 1;
     }
@@ -2208,6 +2383,7 @@
     }
 
     .faq-plus {
+      position: relative;
       width: 28px;
       height: 28px;
       flex-shrink: 0;
@@ -2217,9 +2393,28 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.1rem;
-      font-weight: 400;
       transition: transform var(--transition), background var(--transition), color var(--transition);
+    }
+
+    .faq-plus::before,
+    .faq-plus::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      background: currentColor;
+      border-radius: 999px;
+      transform: translate(-50%, -50%);
+    }
+
+    .faq-plus::before {
+      width: 11px;
+      height: 1.75px;
+    }
+
+    .faq-plus::after {
+      width: 1.75px;
+      height: 11px;
     }
 
     .faq-item[open] .faq-plus {
@@ -2289,8 +2484,8 @@
       border-color: var(--border-gold);
     }
 
-    #office-tab-photo:checked ~ .office-tabs label[for="office-tab-photo"],
-    #office-tab-map:checked ~ .office-tabs label[for="office-tab-map"] {
+    #office-tab-photo:checked~.office-tabs label[for="office-tab-photo"],
+    #office-tab-map:checked~.office-tabs label[for="office-tab-map"] {
       background: var(--bg-dark-accent);
       color: #ffffff;
       border-color: var(--bg-dark-accent);
@@ -2298,8 +2493,8 @@
       box-shadow: 0 6px 16px rgba(20, 19, 17, 0.14);
     }
 
-    #office-tab-photo:checked ~ .office-tabs label[for="office-tab-photo"] svg,
-    #office-tab-map:checked ~ .office-tabs label[for="office-tab-map"] svg {
+    #office-tab-photo:checked~.office-tabs label[for="office-tab-photo"] svg,
+    #office-tab-map:checked~.office-tabs label[for="office-tab-map"] svg {
       color: var(--gold-light);
     }
 
@@ -2324,8 +2519,8 @@
       transition: opacity 0.35s ease;
     }
 
-    #office-tab-photo:checked ~ .office-panels .panel-photo,
-    #office-tab-map:checked ~ .office-panels .panel-map {
+    #office-tab-photo:checked~.office-panels .panel-photo,
+    #office-tab-map:checked~.office-panels .panel-map {
       opacity: 1;
       pointer-events: auto;
     }
@@ -2477,58 +2672,131 @@
     }
 
     @media (max-width: 920px) {
+      .brand {
+        position: relative;
+        z-index: 101;
+      }
+
       .nav-cta {
         display: none;
       }
 
       .nav-toggle-label {
         display: flex;
+        position: relative;
+        z-index: 101;
       }
 
       .nav-links {
         position: fixed;
-        top: 82px;
-        left: 20px;
-        right: 20px;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        z-index: 100;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-        padding: 24px;
-        border-radius: var(--radius-md);
-        background: rgba(255, 255, 255, 0.98);
-        border: 1px solid var(--border-gold);
-        box-shadow: 0 24px 50px rgba(26, 25, 23, 0.14);
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        padding: 96px 24px 168px;
+        background: var(--bg-primary);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
         opacity: 0;
         visibility: hidden;
-        transform: translateY(-10px);
-        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+        pointer-events: none;
+        transform: translateX(100%);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, visibility 0.35s ease;
+      }
+
+      .nav-links li {
+        width: 100%;
+      }
+
+      .nav-links li:not(.nav-mobile-cta) a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 4px;
+        font-size: 1.15rem;
+        font-weight: 500;
+        border-radius: 0;
+        background: transparent;
+        border-bottom: 1px solid rgba(26, 25, 23, 0.07);
+      }
+
+      .nav-links li:not(.nav-mobile-cta) a:hover,
+      .nav-links li:not(.nav-mobile-cta) a.active {
+        background: transparent;
+        color: var(--gold-dark);
+      }
+
+      .nav-links li:not(.nav-mobile-cta) a::after {
+        display: none;
       }
 
       .nav-mobile-cta {
-        display: block;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 102;
         width: 100%;
-        margin-top: 8px;
+        margin-top: 0;
+        padding: 16px 24px calc(22px + env(safe-area-inset-bottom, 0px));
+        background: var(--bg-primary);
+        border-top: 1px solid rgba(26, 25, 23, 0.08);
       }
 
       .nav-mobile-cta .btn {
         width: 100%;
+        padding: 13px 20px;
       }
 
-      .nav-toggle:checked ~ .nav-links {
+      .nav-mobile-cta .btn-wa {
+        background: #ffffff;
+        color: var(--text-primary);
+        border: 1px solid rgba(26, 25, 23, 0.14);
+        box-shadow: 0 6px 18px rgba(20, 19, 17, 0.05);
+      }
+
+      .nav-mobile-cta .btn-wa:hover {
+        border-color: var(--border-gold);
+        color: var(--gold-dark);
+      }
+
+      .nav-mobile-cta .btn-wa svg {
+        color: #1f9d55;
+        flex-shrink: 0;
+      }
+
+      html.menu-open,
+      body.menu-open {
+        overflow: hidden;
+        touch-action: none;
+      }
+
+      .nav-toggle:checked~.nav-links {
         opacity: 1;
         visibility: visible;
-        transform: translateY(0);
+        pointer-events: auto;
+        transform: translateX(0);
       }
 
-      .nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+      .nav-toggle:checked+.nav-toggle-label span:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
       }
 
-      .nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+      .nav-toggle:checked+.nav-toggle-label span:nth-child(2) {
         opacity: 0;
       }
 
-      .nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+      .nav-toggle:checked+.nav-toggle-label span:nth-child(3) {
         transform: translateY(-7px) rotate(-45deg);
       }
 
@@ -2564,14 +2832,12 @@
       }
 
       .hero-overlay-left {
-        background: linear-gradient(
-          180deg,
-          rgba(250, 248, 244, 0.96) 0%,
-          rgba(250, 248, 244, 0.88) 28%,
-          rgba(250, 248, 244, 0) 42%,
-          rgba(250, 248, 244, 0) 68%,
-          rgba(250, 248, 244, 0.92) 92%
-        );
+        background: linear-gradient(180deg,
+            rgba(250, 248, 244, 0.96) 0%,
+            rgba(250, 248, 244, 0.88) 28%,
+            rgba(250, 248, 244, 0) 42%,
+            rgba(250, 248, 244, 0) 68%,
+            rgba(250, 248, 244, 0.92) 92%);
       }
 
       .services-interactive {
@@ -2619,7 +2885,7 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      #proj-all:checked ~ .projects-grid .project-card.featured {
+      #proj-all:checked~.projects-grid .project-card.featured {
         grid-column: span 2;
       }
 
@@ -2826,11 +3092,11 @@
         grid-template-columns: 1fr;
       }
 
-      #proj-all:checked ~ .projects-grid .project-card.featured {
+      #proj-all:checked~.projects-grid .project-card.featured {
         grid-column: span 1;
       }
 
-      #proj-all:checked ~ .projects-grid .project-card.featured .project-media {
+      #proj-all:checked~.projects-grid .project-card.featured .project-media {
         height: 260px;
       }
 
@@ -2892,21 +3158,21 @@
         gap: 32px 20px;
       }
 
-      .footer-grid > div:first-child,
-      .footer-grid > div:last-child {
+      .footer-grid>div:first-child,
+      .footer-grid>div:last-child {
         grid-column: 1 / -1;
         text-align: center;
       }
 
-      .footer-grid > div:first-child .brand {
+      .footer-grid>div:first-child .brand {
         justify-content: center;
       }
 
-      .footer-grid > div:first-child .footer-desc {
+      .footer-grid>div:first-child .footer-desc {
         margin-inline: auto;
       }
 
-      .footer-grid > div:last-child .footer-links {
+      .footer-grid>div:last-child .footer-links {
         align-items: center;
       }
 
@@ -2938,17 +3204,14 @@
     }
   </style>
 </head>
+
 <body>
   <!-- ================= NAVBAR ================= -->
   <header class="navbar-wrapper">
     <nav class="navbar container" aria-label="Navigasi Utama">
       <!-- Brand Logo -->
       <a href="#home" class="brand" aria-label="Yasakarsa Design & Build Beranda">
-        <img
-          src="logo-yasakarsa.jpeg"
-          alt="Logo Yasakarsa"
-          class="brand-logo"
-        />
+        <img src="logo-yasakarsa.jpeg" alt="Logo Yasakarsa" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">YASAKARSA</span>
           <span class="brand-tagline">DESIGN &amp; BUILD</span>
@@ -2974,11 +3237,13 @@
         <li class="nav-mobile-cta">
           <a href="#contact" class="btn btn-primary">
             Konsultasi Gratis
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14" />
               <path d="m12 5 7 7-7 7" />
             </svg>
           </a>
+
         </li>
       </ul>
 
@@ -2986,7 +3251,8 @@
       <div class="nav-cta">
         <a href="#contact" class="btn btn-primary">
           Konsultasi Gratis
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14" />
             <path d="m12 5 7 7-7 7" />
           </svg>
@@ -3052,7 +3318,8 @@
             <!-- Mast -->
             <line x1="1185" y1="620" x2="1185" y2="115" />
             <line x1="1201" y1="620" x2="1201" y2="115" />
-            <path d="M1185 580 L1201 555 L1185 530 L1201 505 L1185 480 L1201 455 L1185 430 L1201 405 L1185 380 L1201 355 L1185 330 L1201 305 L1185 280 L1201 255 L1185 230 L1201 205 L1185 180 L1201 155 L1185 130" />
+            <path
+              d="M1185 580 L1201 555 L1185 530 L1201 505 L1185 480 L1201 455 L1185 430 L1201 405 L1185 380 L1201 355 L1185 330 L1201 305 L1185 280 L1201 255 L1185 230 L1201 205 L1185 180 L1201 155 L1185 130" />
             <!-- Jib Arm -->
             <g class="svg-crane-arm">
               <line x1="940" y1="135" x2="1275" y2="135" stroke-width="1.8" />
@@ -3077,11 +3344,13 @@
           <!-- Isometric Construction Plinth & 3 Building Types (Rumah, Villa, Hotel) -->
           <g transform="translate(950, 470)">
             <!-- Soft Ground Shadow -->
-            <polygon class="svg-shadow" points="-310,32 0,-125 310,32 0,188" fill="#B8AA92" opacity="0.32" filter="url(#softGroundShadow)" />
+            <polygon class="svg-shadow" points="-310,32 0,-125 310,32 0,188" fill="#B8AA92" opacity="0.32"
+              filter="url(#softGroundShadow)" />
 
             <g class="svg-pavilion">
               <!-- Plinth / Tapak Bangunan -->
-              <polygon points="-290,15 0,-130 290,15 0,160" fill="#FFFFFF" stroke="url(#goldAccent)" stroke-width="1.6" stroke-opacity="0.85" />
+              <polygon points="-290,15 0,-130 290,15 0,160" fill="#FFFFFF" stroke="url(#goldAccent)" stroke-width="1.6"
+                stroke-opacity="0.85" />
               <polygon points="-290,15 0,160 0,174 -290,29" fill="#DDD3C2" stroke="#9A6610" stroke-opacity="0.45" />
               <polygon points="290,15 0,160 0,174 290,29" fill="#C6B9A3" stroke="#9A6610" stroke-opacity="0.45" />
 
@@ -3100,32 +3369,43 @@
                 <!-- Garden / Lawn Patch -->
                 <polygon points="-195,12 -110,-30 -40,5 -125,47" fill="#D8E5D2" stroke="#9BB591" stroke-opacity="0.5" />
                 <!-- Ground Floor -->
-                <polygon points="-145,-26 -145,-112 15,-192 15,-106" fill="url(#wallLight)" stroke="#C98E24" stroke-opacity="0.4" stroke-width="1.2" />
-                <polygon points="15,-106 15,-192 155,-122 155,-36" fill="url(#wallShade)" stroke="#C98E24" stroke-opacity="0.4" stroke-width="1.2" />
+                <polygon points="-145,-26 -145,-112 15,-192 15,-106" fill="url(#wallLight)" stroke="#C98E24"
+                  stroke-opacity="0.4" stroke-width="1.2" />
+                <polygon points="15,-106 15,-192 155,-122 155,-36" fill="url(#wallShade)" stroke="#C98E24"
+                  stroke-opacity="0.4" stroke-width="1.2" />
                 <!-- Carport Canopy -->
-                <polygon points="-168,-14 -28,-84 10,-65 -130,5" fill="#3A3733" stroke="url(#goldAccent)" stroke-width="1.2" />
+                <polygon points="-168,-14 -28,-84 10,-65 -130,5" fill="#3A3733" stroke="url(#goldAccent)"
+                  stroke-width="1.2" />
                 <!-- Ground Window -->
                 <polygon class="svg-window-glow" points="-122,-38 -122,-98 -25,-146 -25,-86" fill="url(#warmWindow)" />
                 <!-- Upper Floor -->
-                <polygon points="-130,-116 -130,-200 15,-272 15,-188" fill="url(#wallLight)" stroke="#C98E24" stroke-opacity="0.45" stroke-width="1.2" />
-                <polygon points="15,-188 15,-272 145,-207 145,-122" fill="url(#wallShade)" stroke="#C98E24" stroke-opacity="0.45" stroke-width="1.2" />
+                <polygon points="-130,-116 -130,-200 15,-272 15,-188" fill="url(#wallLight)" stroke="#C98E24"
+                  stroke-opacity="0.45" stroke-width="1.2" />
+                <polygon points="15,-188 15,-272 145,-207 145,-122" fill="url(#wallShade)" stroke="#C98E24"
+                  stroke-opacity="0.45" stroke-width="1.2" />
                 <polygon class="svg-window-glow" points="-110,-130 -110,-184 -5,-236 -5,-182" fill="url(#warmWindow)" />
                 <line x1="-58" y1="-156" x2="-58" y2="-210" stroke="#3A3733" stroke-width="2" />
                 <!-- Modern Pelana Roof -->
-                <polygon points="-150,-196 15,-278 78,-312 -88,-230" fill="url(#roofDark)" stroke="url(#goldAccent)" stroke-width="1.5" />
-                <polygon points="15,-278 162,-204 78,-312" fill="#2A2825" stroke="url(#goldAccent)" stroke-width="1.5" />
+                <polygon points="-150,-196 15,-278 78,-312 -88,-230" fill="url(#roofDark)" stroke="url(#goldAccent)"
+                  stroke-width="1.5" />
+                <polygon points="15,-278 162,-204 78,-312" fill="#2A2825" stroke="url(#goldAccent)"
+                  stroke-width="1.5" />
               </g>
 
               <!-- ===== 2. VILLA TROPIS ===== -->
               <g class="bldg-stage bldg-villa">
                 <!-- Reflecting Pool -->
                 <polygon points="-205,16 -110,-32 -28,9 -123,57" fill="#C7E0E8" stroke="#8EB7C4" stroke-width="1" />
-                <polygon class="svg-water-shimmer" points="-190,16 -110,-24 -45,9 -125,49" fill="#FFFFFF" fill-opacity="0.45" />
+                <polygon class="svg-water-shimmer" points="-190,16 -110,-24 -45,9 -125,49" fill="#FFFFFF"
+                  fill-opacity="0.45" />
                 <!-- Timber Deck -->
-                <polygon points="-165,-22 15,-112 180,-30 0,60" fill="#E8DFD1" stroke="#C98E24" stroke-opacity="0.45" stroke-width="1.1" />
+                <polygon points="-165,-22 15,-112 180,-30 0,60" fill="#E8DFD1" stroke="#C98E24" stroke-opacity="0.45"
+                  stroke-width="1.1" />
                 <!-- Villa Pavilion Walls -->
-                <polygon points="-145,-32 -145,-116 15,-196 15,-112" fill="url(#wallLight)" stroke="#C98E24" stroke-opacity="0.4" stroke-width="1.2" />
-                <polygon points="15,-112 15,-196 160,-124 160,-40" fill="url(#wallShade)" stroke="#C98E24" stroke-opacity="0.4" stroke-width="1.2" />
+                <polygon points="-145,-32 -145,-116 15,-196 15,-112" fill="url(#wallLight)" stroke="#C98E24"
+                  stroke-opacity="0.4" stroke-width="1.2" />
+                <polygon points="15,-112 15,-196 160,-124 160,-40" fill="url(#wallShade)" stroke="#C98E24"
+                  stroke-opacity="0.4" stroke-width="1.2" />
                 <!-- Open Warm Glass Doors -->
                 <polygon class="svg-window-glow" points="-130,-40 -130,-104 0,-169 0,-105" fill="url(#warmWindow)" />
                 <g stroke="#3A3733" stroke-width="2">
@@ -3133,22 +3413,29 @@
                   <line x1="-44" y1="-83" x2="-44" y2="-147" />
                 </g>
                 <!-- Tropical Limas Roof -->
-                <polygon points="-178,-110 15,-206 10,-276" fill="url(#roofDark)" stroke="url(#goldAccent)" stroke-width="1.5" />
-                <polygon points="15,-206 186,-120 10,-276" fill="#2A2825" stroke="url(#goldAccent)" stroke-width="1.5" />
-                <polygon points="-178,-110 10,-276 15,-206" fill="#46423D" stroke="url(#goldAccent)" stroke-width="1.4" />
+                <polygon points="-178,-110 15,-206 10,-276" fill="url(#roofDark)" stroke="url(#goldAccent)"
+                  stroke-width="1.5" />
+                <polygon points="15,-206 186,-120 10,-276" fill="#2A2825" stroke="url(#goldAccent)"
+                  stroke-width="1.5" />
+                <polygon points="-178,-110 10,-276 15,-206" fill="#46423D" stroke="url(#goldAccent)"
+                  stroke-width="1.4" />
                 <circle cx="10" cy="-282" r="3.5" fill="#D9A441" />
               </g>
 
               <!-- ===== 3. HOTEL & BANGUNAN BERTINGKAT ===== -->
               <g class="bldg-stage bldg-hotel">
                 <!-- Entry Canopy -->
-                <polygon points="-175,-12 -65,-67 -20,-45 -130,10" fill="#3A3733" stroke="url(#goldAccent)" stroke-width="1.2" />
+                <polygon points="-175,-12 -65,-67 -20,-45 -130,10" fill="#3A3733" stroke="url(#goldAccent)"
+                  stroke-width="1.2" />
                 <!-- 4-Story Hotel Tower Left & Right -->
-                <polygon points="-145,-26 -145,-260 15,-340 15,-106" fill="url(#wallLight)" stroke="#9A6610" stroke-opacity="0.72" stroke-width="1.4" />
-                <polygon points="15,-106 15,-340 165,-265 165,-31" fill="url(#wallShade)" stroke="#9A6610" stroke-opacity="0.72" stroke-width="1.4" />
+                <polygon points="-145,-26 -145,-260 15,-340 15,-106" fill="url(#wallLight)" stroke="#9A6610"
+                  stroke-opacity="0.72" stroke-width="1.4" />
+                <polygon points="15,-106 15,-340 165,-265 165,-31" fill="url(#wallShade)" stroke="#9A6610"
+                  stroke-opacity="0.72" stroke-width="1.4" />
 
                 <!-- Tiered Hotel Floor Windows (Left Facade) -->
-                <g fill="url(#warmWindow)" stroke="#9A6610" stroke-opacity="0.55" stroke-width="0.9" class="svg-window-glow">
+                <g fill="url(#warmWindow)" stroke="#9A6610" stroke-opacity="0.55" stroke-width="0.9"
+                  class="svg-window-glow">
                   <polygon points="-128,-50 -128,-82 -2,-145 -2,-113" />
                   <polygon points="-128,-104 -128,-136 -2,-199 -2,-167" />
                   <polygon points="-128,-158 -128,-190 -2,-253 -2,-221" />
@@ -3165,8 +3452,10 @@
                 </g>
 
                 <!-- Hotel Rooftop Crown -->
-                <polygon points="-158,-260 15,-346 178,-265 5,-178" fill="url(#roofDark)" stroke="url(#goldAccent)" stroke-width="1.6" />
-                <polygon points="-115,-274 15,-339 135,-279 5,-214" fill="#46423D" stroke="#EAB955" stroke-width="1.1" />
+                <polygon points="-158,-260 15,-346 178,-265 5,-178" fill="url(#roofDark)" stroke="url(#goldAccent)"
+                  stroke-width="1.6" />
+                <polygon points="-115,-274 15,-339 135,-279 5,-214" fill="#46423D" stroke="#EAB955"
+                  stroke-width="1.1" />
               </g>
             </g>
           </g>
@@ -3179,7 +3468,7 @@
         <div class="hero-main">
           <!-- Left Content -->
           <div class="hero-content">
-            
+
 
             <h1 class="hero-title">
               Dari Rencana<br />
@@ -3194,7 +3483,8 @@
             <div class="hero-actions">
               <a href="#contact" class="btn btn-primary btn-lg btn-consult">
                 Konsultasi Gratis
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17 17 7" />
                   <path d="M7 7h10v10" />
                 </svg>
@@ -3202,7 +3492,8 @@
 
               <a href="#projects" class="btn-video">
                 <span class="play-circle" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M5 12h14" />
                     <path d="m13 6 6 6-6 6" />
                   </svg>
@@ -3215,7 +3506,8 @@
             <div class="hero-stats" aria-label="Pencapaian Kami">
               <div class="stat-item">
                 <div class="stat-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M4 21h16" />
                     <path d="M6 21V6a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v15" />
                     <path d="M15 11h3a2 2 0 0 1 2 2v8" />
@@ -3231,7 +3523,8 @@
 
               <div class="stat-item">
                 <div class="stat-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20" />
                     <circle cx="10" cy="7.5" r="3.5" />
                     <path d="M20 20v-1.5a3.5 3.5 0 0 0-2.5-3.35" />
@@ -3246,7 +3539,8 @@
 
               <div class="stat-item">
                 <div class="stat-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="8.5" r="5.5" />
                     <path d="M9 13.5 7.5 21l4.5-2.5L16.5 21 15 13.5" />
                   </svg>
@@ -3270,7 +3564,8 @@
                 Pengerjaan rapi, material terstandar, dan bergaransi resmi.
               </p>
               <a href="#services" class="floating-plus" aria-label="Lihat Layanan Kami">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M12 5v14" />
                   <path d="M5 12h14" />
                 </svg>
@@ -3283,7 +3578,8 @@
         <div class="hero-services-bar" aria-label="Spesifikasi Material Teruji SNI">
           <div class="service-card">
             <div class="service-icon icon-arch" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4 20h16" />
                 <path d="M6 20V9.5a2 2 0 0 1 1.1-1.79l4-2a2 2 0 0 1 1.8 0l4 2A2 2 0 0 1 18 9.5V20" />
                 <path d="M10 20v-4a2 2 0 0 1 4 0v4" />
@@ -3297,7 +3593,8 @@
 
           <div class="service-card">
             <div class="service-icon icon-interior" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
                 <path d="M3 12h18" />
                 <path d="M12 5v7" />
@@ -3313,7 +3610,8 @@
 
           <div class="service-card">
             <div class="service-icon icon-planning" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
                 <path d="m9 12 2 2 4-4" />
               </svg>
@@ -3326,8 +3624,10 @@
 
           <div class="service-card">
             <div class="service-icon icon-3d" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20 8.5a2 2 0 0 0-1-1.73l-6-3.46a2 2 0 0 0-2 0l-6 3.46A2 2 0 0 0 4 8.5v7a2 2 0 0 0 1 1.73l6 3.46a2 2 0 0 0 2 0l6-3.46a2 2 0 0 0 1-1.73Z" />
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M20 8.5a2 2 0 0 0-1-1.73l-6-3.46a2 2 0 0 0-2 0l-6 3.46A2 2 0 0 0 4 8.5v7a2 2 0 0 0 1 1.73l6 3.46a2 2 0 0 0 2 0l6-3.46a2 2 0 0 0 1-1.73Z" />
                 <path d="m4.3 7.3 7.7 4.45 7.7-4.45" />
                 <path d="M12 21v-9.25" />
               </svg>
@@ -3407,37 +3707,30 @@
           <!-- Right: Live Image Preview Showcase -->
           <div class="services-preview">
             <figure class="service-preview-card preview-1">
-              <img
-                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
-                alt="Contoh Proyek Bangun Rumah Tinggal Modern"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+                alt="Contoh Proyek Bangun Rumah Tinggal Modern" loading="lazy" />
               <figcaption class="preview-caption">
                 <span class="preview-tag">01 · Bangun Rumah Tinggal</span>
                 <h4>Konstruksi Rumah Kokoh &amp; Siap Huni</h4>
-                <p>Mulai dari pekerjaan pondasi, struktur beton bertulang, pasangan bata rapi, hingga serah terima kunci.</p>
+                <p>Mulai dari pekerjaan pondasi, struktur beton bertulang, pasangan bata rapi, hingga serah terima
+                  kunci.</p>
               </figcaption>
             </figure>
 
             <figure class="service-preview-card preview-2">
-              <img
-                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80"
-                alt="Contoh Proyek Bangun Villa & Resort dengan Kolam Renang"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80"
+                alt="Contoh Proyek Bangun Villa & Resort dengan Kolam Renang" loading="lazy" />
               <figcaption class="preview-caption">
                 <span class="preview-tag">02 · Bangun Villa &amp; Resort</span>
                 <h4>Detail Pengerjaan Hangat &amp; Bernilai Investasi</h4>
-                <p>Finishing kayu, batu alam, pencahayaan taman, dan tata ruang nyaman untuk hunian maupun sewa wisata.</p>
+                <p>Finishing kayu, batu alam, pencahayaan taman, dan tata ruang nyaman untuk hunian maupun sewa wisata.
+                </p>
               </figcaption>
             </figure>
 
             <figure class="service-preview-card preview-3">
-              <img
-                src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80"
-                alt="Contoh Proyek Bangun Hotel & Komersial"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80"
+                alt="Contoh Proyek Bangun Hotel & Komersial" loading="lazy" />
               <figcaption class="preview-caption">
                 <span class="preview-tag">03 · Bangun Hotel &amp; Komersial</span>
                 <h4>Eksekusi Bertingkat yang Terukur &amp; Tepat Waktu</h4>
@@ -3448,9 +3741,7 @@
             <figure class="service-preview-card preview-4">
               <img
                 src="https://plus.unsplash.com/premium_photo-1670360414483-64e6d9ba9038?auto=format&fit=crop&w=1200&q=80"
-                alt="Contoh Renovasi & Finishing Interior Hangat Minimalis"
-                loading="lazy"
-              />
+                alt="Contoh Renovasi & Finishing Interior Hangat Minimalis" loading="lazy" />
               <figcaption class="preview-caption">
                 <span class="preview-tag">04 · Renovasi &amp; Finishing Interior</span>
                 <h4>Pembaruan Tampilan &amp; Penguatan Struktur</h4>
@@ -3460,10 +3751,14 @@
           </div>
 
           <div class="services-slider-dots" aria-label="Navigasi Slide Layanan">
-            <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Slide 1: Bangun Rumah Tinggal" aria-current="true"></button>
-            <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2: Bangun Villa &amp; Resort"></button>
-            <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3: Bangun Hotel &amp; Komersial"></button>
-            <button type="button" class="slider-dot" data-slide="3" aria-label="Slide 4: Renovasi &amp; Finishing Interior"></button>
+            <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Slide 1: Bangun Rumah Tinggal"
+              aria-current="true"></button>
+            <button type="button" class="slider-dot" data-slide="1"
+              aria-label="Slide 2: Bangun Villa &amp; Resort"></button>
+            <button type="button" class="slider-dot" data-slide="2"
+              aria-label="Slide 3: Bangun Hotel &amp; Komersial"></button>
+            <button type="button" class="slider-dot" data-slide="3"
+              aria-label="Slide 4: Renovasi &amp; Finishing Interior"></button>
           </div>
         </div>
       </div>
@@ -3490,7 +3785,8 @@
               Karya Nyata di <span class="text-gold">Setiap Sudut</span>
             </h2>
             <p class="section-subtitle">
-              Cuplikan proyek pembangunan dan renovasi yang telah kami selesaikan dengan standar struktur dan finishing terbaik.
+              Cuplikan proyek pembangunan dan renovasi yang telah kami selesaikan dengan standar struktur dan finishing
+              terbaik.
             </p>
           </div>
 
@@ -3507,11 +3803,8 @@
           <!-- Card 1: Featured -->
           <article class="project-card featured" data-cat="villa">
             <div class="project-media">
-              <img
-                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80"
-                alt="Villa Tropis Kolam Renang di Ubud"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80"
+                alt="Villa Tropis Kolam Renang di Ubud" loading="lazy" />
               <span class="project-index">01</span>
             </div>
             <div class="project-body">
@@ -3519,7 +3812,8 @@
                 <span class="project-cat">Villa &amp; Resort · Ubud</span>
                 <h3 class="project-title">Villa Tropis Kayu &amp; Kolam Renang</h3>
                 <p class="project-desc">
-                  Pembangunan villa 2 lantai dari pondasi hingga finishing dek kayu ulin dan kolam renang berkonsep terbuka.
+                  Pembangunan villa 2 lantai dari pondasi hingga finishing dek kayu ulin dan kolam renang berkonsep
+                  terbuka.
                 </p>
               </div>
               <div class="project-meta-row">
@@ -3532,11 +3826,8 @@
           <!-- Card 2 -->
           <article class="project-card" data-cat="rumah">
             <div class="project-media">
-              <img
-                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
-                alt="Hunian Modern Aksen Kayu di Kemang"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+                alt="Hunian Modern Aksen Kayu di Kemang" loading="lazy" />
               <span class="project-index">02</span>
             </div>
             <div class="project-body">
@@ -3557,11 +3848,8 @@
           <!-- Card 3 -->
           <article class="project-card" data-cat="hotel">
             <div class="project-media">
-              <img
-                src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80"
-                alt="Boutique Resort dan Hotel di Seminyak"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80"
+                alt="Boutique Resort dan Hotel di Seminyak" loading="lazy" />
               <span class="project-index">03</span>
             </div>
             <div class="project-body">
@@ -3582,11 +3870,8 @@
           <!-- Card 4 -->
           <article class="project-card" data-cat="rumah">
             <div class="project-media">
-              <img
-                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
-                alt="Rumah Keluarga Minimalis di BSD"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+                alt="Rumah Keluarga Minimalis di BSD" loading="lazy" />
               <span class="project-index">04</span>
             </div>
             <div class="project-body">
@@ -3609,9 +3894,7 @@
             <div class="project-media">
               <img
                 src="https://plus.unsplash.com/premium_photo-1676968002767-1f6a09891350?auto=format&fit=crop&w=1200&q=80"
-                alt="Renovasi Interior Ruang Keluarga di Menteng"
-                loading="lazy"
-              />
+                alt="Renovasi Interior Ruang Keluarga di Menteng" loading="lazy" />
               <span class="project-index">05</span>
             </div>
             <div class="project-body">
@@ -3647,25 +3930,30 @@
               Tukang Berpengalaman, Pengerjaan <span class="text-gold">Terukur &amp; Rapi</span>
             </h2>
             <p class="about-text">
-              Yasakarsa hadir sebagai mitra bangun dan renovasi yang menggabungkan keahlian tukang lapangan berpengalaman dengan manajemen proyek yang transparan—sehingga setiap rupiah anggaran Anda terkonversi menjadi bangunan yang kokoh.
+              Yasakarsa hadir sebagai mitra bangun dan renovasi yang menggabungkan keahlian tukang lapangan
+              berpengalaman dengan manajemen proyek yang transparan—sehingga setiap rupiah anggaran Anda terkonversi
+              menjadi bangunan yang kokoh.
             </p>
 
             <div class="about-pillars">
               <div class="pillar-item">
                 <span class="pillar-mark" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </span>
                 <div>
                   <h3>RAB Transparan di Awal</h3>
-                  <p>Rincian spesifikasi material dan biaya kerja disepakati jelas sebelum proyek dimulai, bebas biaya tersembunyi.</p>
+                  <p>Rincian spesifikasi material dan biaya kerja disepakati jelas sebelum proyek dimulai, bebas biaya
+                    tersembunyi.</p>
                 </div>
               </div>
 
               <div class="pillar-item">
                 <span class="pillar-mark" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </span>
@@ -3677,13 +3965,15 @@
 
               <div class="pillar-item">
                 <span class="pillar-mark" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </span>
                 <div>
                   <h3>Garansi Struktur &amp; Kebocoran</h3>
-                  <p>Jaminan pemeliharaan setelah serah terima kunci untuk memastikan bangunan tetap nyaman dan aman.</p>
+                  <p>Jaminan pemeliharaan setelah serah terima kunci untuk memastikan bangunan tetap nyaman dan aman.
+                  </p>
                 </div>
               </div>
             </div>
@@ -3694,9 +3984,7 @@
             <div class="about-photo-frame">
               <img
                 src="https://plus.unsplash.com/premium_photo-1670360414483-64e6d9ba9038?auto=format&fit=crop&w=1200&q=80"
-                alt="Hasil Pengerjaan Interior Minimalis Yasakarsa"
-                loading="lazy"
-              />
+                alt="Hasil Pengerjaan Interior Minimalis Yasakarsa" loading="lazy" />
             </div>
             <aside class="about-signature-card" aria-label="Pengalaman Tim">
               <span class="signature-num">15+ Tahun</span>
@@ -3728,7 +4016,8 @@
               <span class="process-snake" aria-hidden="true"></span>
               <div class="process-card-top">
                 <span class="process-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
@@ -3749,7 +4038,8 @@
               <span class="process-snake" aria-hidden="true"></span>
               <div class="process-card-top">
                 <span class="process-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                     <polyline points="14 2 14 8 20 8" />
                     <line x1="16" y1="13" x2="8" y2="13" />
@@ -3772,7 +4062,8 @@
               <span class="process-snake" aria-hidden="true"></span>
               <div class="process-card-top">
                 <span class="process-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z" />
                     <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" />
                     <path d="M4 15v-3a6 6 0 0 1 6-6h0" />
@@ -3795,7 +4086,8 @@
               <span class="process-snake" aria-hidden="true"></span>
               <div class="process-card-top">
                 <span class="process-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                     <path d="m9 12 2 2 4-4" />
                   </svg>
@@ -3825,7 +4117,8 @@
               Artikel &amp; Informasi <span class="text-gold">Konstruksi</span>
             </h2>
             <p class="section-subtitle">
-              Tips praktis seputar perencanaan anggaran, pemilihan material bangunan, hingga perawatan hunian dari tim kami.
+              Tips praktis seputar perencanaan anggaran, pemilihan material bangunan, hingga perawatan hunian dari tim
+              kami.
             </p>
           </div>
 
@@ -3839,11 +4132,8 @@
           <!-- Article 1 -->
           <article class="article-card">
             <div class="article-thumb">
-              <img
-                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
-                alt="Panduan Menghitung Biaya Bangun Rumah"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+                alt="Panduan Menghitung Biaya Bangun Rumah" loading="lazy" />
             </div>
             <div class="article-body">
               <div>
@@ -3856,7 +4146,8 @@
                   Cara Menghitung Estimasi Biaya Bangun Rumah per Meter Secara Akurat
                 </h3>
                 <p class="article-excerpt">
-                  Pahami komponen biaya pondasi, struktur beton, hingga finishing agar rencana anggaran tetap aman dan terkendali.
+                  Pahami komponen biaya pondasi, struktur beton, hingga finishing agar rencana anggaran tetap aman dan
+                  terkendali.
                 </p>
               </div>
               <div class="article-footer">
@@ -3872,11 +4163,8 @@
           <!-- Article 2 -->
           <article class="article-card">
             <div class="article-thumb">
-              <img
-                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1000&q=80"
-                alt="Material Tahan Cuaca Tropis untuk Villa"
-                loading="lazy"
-              />
+              <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1000&q=80"
+                alt="Material Tahan Cuaca Tropis untuk Villa" loading="lazy" />
             </div>
             <div class="article-body">
               <div>
@@ -3889,7 +4177,8 @@
                   Memilih Material Tahan Cuaca Tropis untuk Villa &amp; Bangunan Usaha
                 </h3>
                 <p class="article-excerpt">
-                  Perbandingan kayu ulin, batu alam, dan rangka baja ringan agar bangunan lebih awet serta hemat biaya perawatan.
+                  Perbandingan kayu ulin, batu alam, dan rangka baja ringan agar bangunan lebih awet serta hemat biaya
+                  perawatan.
                 </p>
               </div>
               <div class="article-footer">
@@ -3907,9 +4196,7 @@
             <div class="article-thumb">
               <img
                 src="https://plus.unsplash.com/premium_photo-1676968002767-1f6a09891350?auto=format&fit=crop&w=1000&q=80"
-                alt="Tanda Bangunan Perlu Renovasi Total"
-                loading="lazy"
-              />
+                alt="Tanda Bangunan Perlu Renovasi Total" loading="lazy" />
             </div>
             <div class="article-body">
               <div>
@@ -3922,7 +4209,8 @@
                   7 Tanda Struktur Bangunan Lama Perlu Segera Direnovasi Menyeluruh
                 </h3>
                 <p class="article-excerpt">
-                  Kenali gejala retak struktur, rembesan atap, dan instalasi listrik tua sebelum kerusakan menyebar lebih luas.
+                  Kenali gejala retak struktur, rembesan atap, dan instalasi listrik tua sebelum kerusakan menyebar
+                  lebih luas.
                 </p>
               </div>
               <div class="article-footer">
@@ -3960,40 +4248,44 @@
             <details class="faq-item" open>
               <summary>
                 <span>Apakah melayani sistem borongan penuh atau jasa tenaga saja?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-plus" aria-hidden="true"></span>
               </summary>
               <p class="faq-answer">
-                Keduanya bisa. Anda dapat memilih sistem <strong>borongan penuh</strong> (material + jasa tukang terima beres) maupun <strong>borongan jasa tenaga saja</strong> jika material ingin disediakan sendiri.
+                Keduanya bisa. Anda dapat memilih sistem <strong>borongan penuh</strong> (material + jasa tukang terima
+                beres) maupun <strong>borongan jasa tenaga saja</strong> jika material ingin disediakan sendiri.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
                 <span>Apakah survei lokasi dan penyusunan RAB awal dikenakan biaya?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-plus" aria-hidden="true"></span>
               </summary>
               <p class="faq-answer">
-                Untuk area Jabodetabek, Bandung, dan Bali, konsultasi awal serta survei pengukuran lokasi kami berikan <strong>gratis</strong> sebelum penyusunan penawaran RAB.
+                Untuk area Jabodetabek, Bandung, dan Bali, konsultasi awal serta survei pengukuran lokasi kami berikan
+                <strong>gratis</strong> sebelum penyusunan penawaran RAB.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
                 <span>Bagaimana sistem pembayaran proyek berjalan?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-plus" aria-hidden="true"></span>
               </summary>
               <p class="faq-answer">
-                Pembayaran dilakukan secara bertahap (termin) mengikuti progres nyata di lapangan—mulai dari persiapan/pondasi, struktur, atap, hingga finishing &amp; serah terima kunci.
+                Pembayaran dilakukan secara bertahap (termin) mengikuti progres nyata di lapangan—mulai dari
+                persiapan/pondasi, struktur, atap, hingga finishing &amp; serah terima kunci.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
                 <span>Apakah ada garansi setelah bangunan selesai dikerjakan?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-plus" aria-hidden="true"></span>
               </summary>
               <p class="faq-answer">
-                Ya, setiap proyek kami lengkapi dengan masa pemeliharaan dan <strong>garansi kebocoran serta struktur</strong> resmi setelah serah terima kunci.
+                Ya, setiap proyek kami lengkapi dengan masa pemeliharaan dan <strong>garansi kebocoran serta
+                  struktur</strong> resmi setelah serah terima kunci.
               </p>
             </details>
           </div>
@@ -4016,14 +4308,17 @@
               Siap Memulai Rencana <span class="text-gold">Bangunan Anda?</span>
             </h2>
             <p class="contact-lead">
-              Jadwalkan survei lokasi atau konsultasi estimasi biaya (RAB) bersama tim kami secara gratis tanpa komitmen awal.
+              Jadwalkan survei lokasi atau konsultasi estimasi biaya (RAB) bersama tim kami secara gratis tanpa komitmen
+              awal.
             </p>
 
             <div class="contact-details">
               <div class="contact-item">
                 <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                   </svg>
                 </span>
                 <div>
@@ -4035,7 +4330,8 @@
 
               <div class="contact-item">
                 <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <rect width="20" height="16" x="2" y="4" rx="2" />
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                   </svg>
@@ -4049,7 +4345,8 @@
 
               <div class="contact-item">
                 <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
@@ -4071,7 +4368,8 @@
             <div class="office-tabs">
               <div class="office-tab-group" role="tablist" aria-label="Tampilan Kantor">
                 <label for="office-tab-photo" class="office-tab-label" aria-label="Foto Kantor" title="Foto Kantor">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
                     <circle cx="9" cy="9" r="2" />
                     <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
@@ -4080,7 +4378,8 @@
                 </label>
 
                 <label for="office-tab-map" class="office-tab-label" aria-label="Lokasi Maps" title="Lokasi Maps">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
@@ -4092,11 +4391,8 @@
 
             <div class="office-panels">
               <div class="office-panel panel-photo">
-                <img
-                  src="https://images.unsplash.com/photo-1766802981831-8baf453bb1ee?auto=format&fit=crop&w=1200&q=80"
-                  alt="Ruang Konsultasi dan Kantor Yasakarsa"
-                  loading="lazy"
-                />
+                <img src="https://images.unsplash.com/photo-1766802981831-8baf453bb1ee?auto=format&fit=crop&w=1200&q=80"
+                  alt="Ruang Konsultasi dan Kantor Yasakarsa" loading="lazy" />
                 <div class="panel-photo-caption">
                   <strong>Kantor &amp; Studio Yasakarsa</strong>
                   <span>Jl. Kemang Raya No. 48, Jakarta Selatan</span>
@@ -4104,12 +4400,9 @@
               </div>
 
               <div class="office-panel panel-map">
-                <iframe
-                  title="Lokasi Kantor Yasakarsa di Google Maps"
-                  src="https://www.google.com/maps?q=Jalan+Kemang+Raya+Jakarta+Selatan&output=embed"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
+                <iframe title="Lokasi Kantor Yasakarsa di Google Maps"
+                  src="https://www.google.com/maps?q=Jalan+Kemang+Raya+Jakarta+Selatan&output=embed" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
               </div>
             </div>
 
@@ -4118,14 +4411,11 @@
                 <strong>Diskusi Langsung via WhatsApp</strong>
                 <span>Respon cepat &amp; jadwal survei lokasi gratis</span>
               </div>
-              <a
-                href="https://wa.me/6281234567890"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary btn-consult"
-              >
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary btn-consult">
                 Chat Sekarang
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17 17 7" />
                   <path d="M7 7h10v10" />
                 </svg>
@@ -4150,7 +4440,8 @@
             </div>
           </a>
           <p class="footer-desc">
-            Jasa konstruksi &amp; renovasi terpercaya untuk pembangunan rumah tinggal, villa, hotel, dan ruang komersial dengan standar pengerjaan rapi dan bergaransi.
+            Jasa konstruksi &amp; renovasi terpercaya untuk pembangunan rumah tinggal, villa, hotel, dan ruang komersial
+            dengan standar pengerjaan rapi dan bergaransi.
           </p>
         </div>
 
@@ -4203,6 +4494,24 @@
     window.addEventListener('scroll', toggleNavbarBg, { passive: true });
     toggleNavbarBg();
 
+    // Off-canvas mobile menu: lock background scroll & auto-close on link click
+    const navToggle = document.getElementById('nav-toggle');
+    if (navToggle) {
+      const syncMenuScrollLock = () => {
+        const isOpen = navToggle.checked;
+        document.documentElement.classList.toggle('menu-open', isOpen);
+        document.body.classList.toggle('menu-open', isOpen);
+      };
+
+      navToggle.addEventListener('change', syncMenuScrollLock);
+      document.querySelectorAll('.nav-links a').forEach((link) => {
+        link.addEventListener('click', () => {
+          navToggle.checked = false;
+          syncMenuScrollLock();
+        });
+      });
+    }
+
     // Mobile Services Slider Dots Sync
     const servicesPreview = document.querySelector('.services-preview');
     const sliderDots = document.querySelectorAll('.services-slider-dots .slider-dot');
@@ -4251,4 +4560,5 @@
     }
   </script>
 </body>
+
 </html>
