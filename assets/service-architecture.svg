@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="55%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#D9A441" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="win1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE69E" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B37E22" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3CD74"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+    <pattern id="grid1" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#D9A441" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="#111115"/>
+  <rect width="800" height="540" fill="url(#grid1)"/>
+  <rect width="800" height="540" fill="url(#g1)"/>
+
+  <!-- Architectural Elevation Framing -->
+  <g stroke="#D9A441" stroke-opacity="0.24" stroke-dasharray="5 5">
+    <line x1="90" y1="90" x2="710" y2="90"/>
+    <line x1="90" y1="430" x2="710" y2="430"/>
+    <line x1="150" y1="60" x2="150" y2="460"/>
+    <line x1="650" y1="60" x2="650" y2="460"/>
+  </g>
+
+  <!-- Modern Cantilevered Residence Elevation -->
+  <!-- Ground Floor -->
+  <rect x="170" y="280" width="440" height="150" fill="#17171C" stroke="url(#gold1)" stroke-width="1.5"/>
+  <rect x="200" y="305" width="210" height="125" fill="url(#win1)"/>
+  <g stroke="#111115" stroke-width="3">
+    <line x1="270" y1="305" x2="270" y2="430"/>
+    <line x1="340" y1="305" x2="340" y2="430"/>
+  </g>
+  <!-- Stone Cladding / Louvers -->
+  <g stroke="#D9A441" stroke-opacity="0.45" stroke-width="1.4">
+    <line x1="440" y1="280" x2="440" y2="430"/>
+    <line x1="465" y1="280" x2="465" y2="430"/>
+    <line x1="490" y1="280" x2="490" y2="430"/>
+    <line x1="515" y1="280" x2="515" y2="430"/>
+    <line x1="540" y1="280" x2="540" y2="430"/>
+    <line x1="565" y1="280" x2="565" y2="430"/>
+  </g>
+
+  <!-- Upper Cantilever Volume -->
+  <rect x="130" y="140" width="430" height="140" fill="#1B1B21" stroke="url(#gold1)" stroke-width="1.6"/>
+  <rect x="155" y="162" width="275" height="96" fill="url(#win1)"/>
+  <g stroke="#111115" stroke-width="3">
+    <line x1="245" y1="162" x2="245" y2="258"/>
+    <line x1="335" y1="162" x2="335" y2="258"/>
+  </g>
+  <!-- Roof Overhang -->
+  <rect x="112" y="128" width="468" height="14" rx="2" fill="#25242A" stroke="#F3CD74" stroke-width="1.4"/>
+  <!-- Reflecting Pool -->
+  <rect x="150" y="430" width="480" height="22" fill="#181510" stroke="#D9A441" stroke-opacity="0.4"/>
+  <rect x="195" y="434" width="220" height="12" fill="#D9A441" fill-opacity="0.2"/>
+</svg>

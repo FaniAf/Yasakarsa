@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" fill="none">
+  <defs>
+    <!-- Ambient Gold Glows -->
+    <radialGradient id="goldGlowMain" cx="68%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#D9A441" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#B37E22" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="windowGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFE69E" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#D9A441" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#B37E22" stop-opacity="0.08" />
+    </radialGradient>
+
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3CD74" />
+      <stop offset="55%" stop-color="#D9A441" />
+      <stop offset="100%" stop-color="#8A5E14" />
+    </linearGradient>
+
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#26252B" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+
+    <linearGradient id="wallDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D1D22" />
+      <stop offset="100%" stop-color="#101014" />
+    </linearGradient>
+
+    <!-- Blueprint Grid Pattern -->
+    <pattern id="blueprintGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#D9A441" stroke-opacity="0.07" stroke-width="1" />
+      <path d="M 24 0 L 24 48 M 0 24 L 48 24" fill="none" stroke="#D9A441" stroke-opacity="0.03" stroke-width="0.75" />
+    </pattern>
+
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+  </defs>
+
+  <!-- Base Dark Canvas -->
+  <rect width="1400" height="820" fill="#0D0D0F" />
+  <rect width="1400" height="820" fill="url(#blueprintGrid)" />
+  <rect width="1400" height="820" fill="url(#goldGlowMain)" />
+
+  <!-- Subtle Architectural Construction Circles & Dimension Lines -->
+  <g opacity="0.24" stroke="#D9A441" stroke-width="1">
+    <circle cx="960" cy="390" r="290" stroke-dasharray="6 8" />
+    <circle cx="960" cy="390" r="210" stroke-opacity="0.35" />
+    <line x1="620" y1="390" x2="1320" y2="390" stroke-dasharray="4 6" />
+    <line x1="960" y1="70" x2="960" y2="710" stroke-dasharray="4 6" />
+  </g>
+
+  <!-- Isometric Blueprint Base Platform -->
+  <g transform="translate(950, 465)">
+    <!-- Base Shadow -->
+    <polygon points="-320,30 0,-135 320,30 0,195" fill="#070709" opacity="0.85" filter="url(#softBlur)" />
+    <!-- Main Plinth -->
+    <polygon points="-300,15 0,-135 300,15 0,165" fill="#131317" stroke="url(#goldStroke)" stroke-width="1.4" stroke-opacity="0.55" />
+    <polygon points="-300,15 0,165 0,180 -300,30" fill="#0E0E11" stroke="#D9A441" stroke-opacity="0.3" />
+    <polygon points="300,15 0,165 0,180 300,30" fill="#18181D" stroke="#D9A441" stroke-opacity="0.3" />
+
+    <!-- Blueprint Floor Grid on Plinth -->
+    <g stroke="#D9A441" stroke-opacity="0.16" stroke-width="0.9">
+      <line x1="-225" y1="-22.5" x2="75" y2="127.5" />
+      <line x1="-150" y1="-60" x2="150" y2="90" />
+      <line x1="-75" y1="-97.5" x2="225" y2="52.5" />
+      <line x1="-225" y1="52.5" x2="75" y2="-97.5" />
+      <line x1="-150" y1="90" x2="150" y2="-60" />
+      <line x1="-75" y1="127.5" x2="225" y2="-22.5" />
+    </g>
+
+    <!-- Warm Interior Pool / Reflection -->
+    <polygon points="-210,18 -110,-32 -30,8 -130,58" fill="#191610" stroke="#D9A441" stroke-opacity="0.45" stroke-width="1" />
+    <polygon points="-195,18 -110,-24 -45,8 -130,50" fill="#D9A441" fill-opacity="0.14" />
+
+    <!-- Ground Floor Volume -->
+    <!-- Left Wall -->
+    <polygon points="-160,-30 -160,-120 20,-210 20,-120" fill="url(#wallDark)" stroke="#D9A441" stroke-opacity="0.45" stroke-width="1.2" />
+    <!-- Right Wall -->
+    <polygon points="20,-120 20,-210 190,-125 190,-35" fill="#17171C" stroke="#D9A441" stroke-opacity="0.45" stroke-width="1.2" />
+    <!-- Front Glowing Glass Facade (Ground Floor) -->
+    <polygon points="-150,-36 -150,-112 10,-192 10,-116" fill="url(#windowGlow)" opacity="0.88" />
+    <!-- Mullions -->
+    <g stroke="#0D0D0F" stroke-width="2.5">
+      <line x1="-110" y1="-56" x2="-110" y2="-132" />
+      <line x1="-70" y1="-76" x2="-70" y2="-152" />
+      <line x1="-30" y1="-96" x2="-30" y2="-172" />
+    </g>
+
+    <!-- Ground Floor Terrace / Deck -->
+    <polygon points="-160,-30 20,-120 190,-35 10,55" fill="#1A1A20" stroke="#D9A441" stroke-opacity="0.5" stroke-width="1.2" />
+
+    <!-- Second Floor Cantilevered Volume -->
+    <!-- Under-soffit glow -->
+    <polygon points="-200,-125 -10,-220 155,-137 -35,-42" fill="#D9A441" fill-opacity="0.18" filter="url(#softBlur)" />
+    <!-- Left Glass Facade (Upper) -->
+    <polygon points="-190,-135 -190,-215 -10,-305 -10,-225" fill="url(#windowGlow)" stroke="url(#goldStroke)" stroke-width="1.4" />
+    <!-- Upper Mullions -->
+    <g stroke="#141418" stroke-width="2.5">
+      <line x1="-145" y1="-157" x2="-145" y2="-237" />
+      <line x1="-100" y1="-180" x2="-100" y2="-260" />
+      <line x1="-55" y1="-202" x2="-55" y2="-282" />
+    </g>
+
+    <!-- Right Upper Wall -->
+    <polygon points="-10,-225 -10,-305 150,-225 150,-145" fill="#16161B" stroke="url(#goldStroke)" stroke-width="1.3" />
+    <!-- Vertical Gold Louvers on Right Facade -->
+    <g stroke="#D9A441" stroke-width="1.6" stroke-opacity="0.72">
+      <line x1="20" y1="-210" x2="20" y2="-290" />
+      <line x1="40" y1="-200" x2="40" y2="-280" />
+      <line x1="60" y1="-190" x2="60" y2="-270" />
+      <line x1="80" y1="-180" x2="80" y2="-260" />
+      <line x1="100" y1="-170" x2="100" y2="-250" />
+      <line x1="120" y1="-160" x2="120" y2="-240" />
+    </g>
+
+    <!-- Roof Slab -->
+    <polygon points="-205,-215 -10,-312 165,-225 -30,-128" fill="url(#roofGrad)" stroke="url(#goldStroke)" stroke-width="1.8" />
+    <!-- Roof Parapet Accent -->
+    <polygon points="-205,-215 -30,-128 -30,-120 -205,-207" fill="#D9A441" fill-opacity="0.65" />
+    <polygon points="165,-225 -30,-128 -30,-120 165,-217" fill="#8A5E14" fill-opacity="0.7" />
+
+    <!-- Architectural Dimension Callout Lines -->
+    <g stroke="#D9A441" stroke-opacity="0.55" stroke-width="1">
+      <line x1="-225" y1="-215" x2="-225" y2="-135" />
+      <line x1="-230" y1="-215" x2="-220" y2="-215" />
+      <line x1="-230" y1="-135" x2="-220" y2="-135" />
+
+      <line x1="-10" y1="-335" x2="165" y2="-248" />
+      <circle cx="-10" cy="-335" r="2.5" fill="#F3CD74" />
+      <circle cx="165" cy="-248" r="2.5" fill="#F3CD74" />
+    </g>
+  </g>
+</svg>
