@@ -540,7 +540,11 @@
       .hero-content .hero-stats,
       .floating-card,
       .floating-plus,
-      .hero-services-bar .service-card {
+      .hero-services-bar .service-card,
+      .process-node,
+      .process-node::after,
+      .process-snake,
+      .process-snake::before {
         animation: none;
       }
 
@@ -1202,6 +1206,10 @@
       pointer-events: auto;
     }
 
+    .services-slider-dots {
+      display: none;
+    }
+
     /* ==========================================================================
        PROJECTS / HASIL KERJA SECTION (LIGHT EDITORIAL GALLERY)
        ========================================================================== */
@@ -1522,46 +1530,357 @@
       line-height: 1.5;
     }
 
-    /* 4-Step Process Strip */
+    /* 4-Step Process Strip (Centered Blinking Dots + Snake Border Light + Dark Finale) */
     .process-header {
-      margin-bottom: 32px;
+      margin-bottom: 36px;
     }
 
     .process-steps {
+      --process-gap: 22px;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
+      gap: var(--process-gap);
+      position: relative;
+    }
+
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .process-node-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      height: 28px;
+    }
+
+    .process-node-wrap::before,
+    .process-node-wrap::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      height: 2px;
+      background: rgba(184, 122, 20, 0.24);
+      transform: translateY(-50%);
+      z-index: 1;
+    }
+
+    .process-node-wrap::before {
+      left: calc(-0.5 * var(--process-gap));
+      right: 50%;
+    }
+
+    .process-node-wrap::after {
+      left: 50%;
+      right: calc(-0.5 * var(--process-gap));
+    }
+
+    .process-step:first-child .process-node-wrap::before,
+    .process-step:last-child .process-node-wrap::after {
+      display: none;
+    }
+
+    .process-node {
+      position: relative;
+      z-index: 2;
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      background: #e6d5b8;
+      border: 2px solid var(--gold-primary);
+      box-shadow: 0 0 0 5px var(--bg-primary);
+      flex-shrink: 0;
+      animation: dotBlink 8s ease-in-out infinite;
+      transition: transform var(--transition), background var(--transition), border-color var(--transition);
+    }
+
+    .process-node::after {
+      content: "";
+      position: absolute;
+      inset: -6px;
+      border-radius: inherit;
+      border: 1.5px solid var(--gold-light);
+      opacity: 0;
+      transform: scale(0.7);
+      animation: dotRipple 8s ease-out infinite;
+    }
+
+    .process-step:nth-child(1) .process-node,
+    .process-step:nth-child(1) .process-node::after { animation-delay: 0s; }
+    .process-step:nth-child(2) .process-node,
+    .process-step:nth-child(2) .process-node::after { animation-delay: 2s; }
+    .process-step:nth-child(3) .process-node,
+    .process-step:nth-child(3) .process-node::after { animation-delay: 4s; }
+    .process-step:nth-child(4) .process-node,
+    .process-step:nth-child(4) .process-node::after { animation-delay: 6s; }
+
+    @keyframes dotBlink {
+      0%, 26%, 100% {
+        background: #e6d5b8;
+        border-color: rgba(184, 122, 20, 0.55);
+        transform: scale(1);
+        box-shadow: 0 0 0 5px var(--bg-primary);
+      }
+      4%, 10%, 16%, 21% {
+        background: var(--gold-light);
+        border-color: var(--gold-dark);
+        transform: scale(1.22);
+        box-shadow: 0 0 0 5px var(--bg-primary), 0 0 14px rgba(229, 169, 59, 0.7);
+      }
+      7%, 13%, 18.5% {
+        background: var(--gold-primary);
+        border-color: var(--gold-light);
+        transform: scale(1.06);
+        box-shadow: 0 0 0 5px var(--bg-primary), 0 0 8px rgba(229, 169, 59, 0.4);
+      }
+    }
+
+    @keyframes dotRipple {
+      0%, 26%, 100% { opacity: 0; transform: scale(0.7); }
+      4% { opacity: 0.85; transform: scale(0.9); }
+      18% { opacity: 0; transform: scale(1.9); }
+    }
+
+    @keyframes snakeFade {
+      0%, 25%, 100% { opacity: 0; }
+      3%, 21% { opacity: 1; }
+    }
+
+    @keyframes snakeOrbit {
+      0% { transform: translate(-50%, -50%) rotate(0deg); }
+      25%, 100% { transform: translate(-50%, -50%) rotate(360deg); }
     }
 
     .process-card {
-      padding: 26px 24px;
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 22px 22px 24px;
       border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid rgba(26, 25, 23, 0.07);
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(26, 25, 23, 0.08);
       box-shadow: 0 10px 28px rgba(20, 19, 17, 0.04);
-      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+      overflow: hidden;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition), background var(--transition);
     }
 
-    .process-card:hover {
+    .process-snake {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 2px;
+      pointer-events: none;
+      z-index: 3;
+      opacity: 0;
+      overflow: hidden;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+      animation: snakeFade 8s linear infinite;
+    }
+
+    .process-snake::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 220%;
+      height: 220%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0deg 255deg,
+        rgba(229, 169, 59, 0.2) 280deg,
+        var(--gold-primary) 318deg,
+        #fff4d2 346deg,
+        var(--gold-light) 356deg,
+        transparent 360deg
+      );
+      transform: translate(-50%, -50%) rotate(0deg);
+      animation: snakeOrbit 8s linear infinite;
+    }
+
+    .process-step:nth-child(1) .process-snake,
+    .process-step:nth-child(1) .process-snake::before { animation-delay: 0s; }
+    .process-step:nth-child(2) .process-snake,
+    .process-step:nth-child(2) .process-snake::before { animation-delay: 2s; }
+    .process-step:nth-child(3) .process-snake,
+    .process-step:nth-child(3) .process-snake::before { animation-delay: 4s; }
+    .process-step:nth-child(4) .process-snake,
+    .process-step:nth-child(4) .process-snake::before { animation-delay: 6s; }
+
+    .process-card::after {
+      content: attr(data-step);
+      position: absolute;
+      right: 16px;
+      bottom: 6px;
+      font-family: var(--font-display);
+      font-size: 3.35rem;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: rgba(184, 122, 20, 0.08);
+      pointer-events: none;
+      user-select: none;
+      transition: color var(--transition), transform var(--transition);
+    }
+
+    .process-card > *:not(.process-snake) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .process-step:nth-child(1) .process-card {
+      background: #ffffff;
+    }
+
+    .process-step:nth-child(2) .process-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fcf9f2 100%);
+    }
+
+    .process-step:nth-child(3) .process-card {
+      background: linear-gradient(180deg, #fcf9f2 0%, #f7f1e3 100%);
+    }
+
+    .process-step.is-finale .process-card {
+      background: linear-gradient(155deg, #252622 0%, #161714 100%);
+      border-color: rgba(229, 169, 59, 0.34);
+      box-shadow: 0 18px 40px rgba(20, 19, 17, 0.18);
+    }
+
+    .process-step.is-finale .process-card::after {
+      color: rgba(229, 169, 59, 0.11);
+    }
+
+    .process-step.is-finale .process-icon {
+      background: rgba(229, 169, 59, 0.14);
+      color: var(--gold-light);
+      border-color: rgba(229, 169, 59, 0.28);
+    }
+
+    .process-step.is-finale .process-badge {
+      color: var(--gold-light);
+      background: rgba(229, 169, 59, 0.14);
+      border-color: rgba(229, 169, 59, 0.3);
+    }
+
+    .process-step.is-finale .process-badge::before {
+      background: var(--gold-light);
+    }
+
+    .process-step.is-finale .process-step-num {
+      color: var(--gold-light);
+    }
+
+    .process-step.is-finale .process-card h3 {
+      color: #ffffff;
+    }
+
+    .process-step.is-finale .process-card p {
+      color: #d4d0c8;
+    }
+
+    .process-step:hover .process-node {
+      background: var(--gold-light);
+      border-color: var(--bg-dark-accent);
+      transform: scale(1.25);
+    }
+
+    .process-step:hover .process-card {
       transform: translateY(-4px);
       border-color: var(--border-gold);
-      box-shadow: 0 18px 38px rgba(184, 122, 20, 0.1);
+      box-shadow: 0 18px 38px rgba(184, 122, 20, 0.12);
+    }
+
+    .process-step:hover .process-card::after {
+      color: rgba(184, 122, 20, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .process-step.is-finale:hover .process-card {
+      border-color: rgba(229, 169, 59, 0.65);
+      box-shadow: 0 22px 44px rgba(20, 19, 17, 0.28);
+    }
+
+    .process-step.is-finale:hover .process-card::after {
+      color: rgba(229, 169, 59, 0.2);
+    }
+
+    .process-step.is-finale:hover .process-icon {
+      background: var(--gold-gradient);
+      color: var(--bg-dark-accent);
+      border-color: transparent;
+    }
+
+    .process-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .process-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(184, 122, 20, 0.09);
+      color: var(--gold-dark);
+      border: 1px solid rgba(184, 122, 20, 0.18);
+      flex-shrink: 0;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .process-step:hover .process-icon {
+      background: var(--bg-dark-accent);
+      color: var(--gold-light);
+      border-color: var(--bg-dark-accent);
+    }
+
+    .process-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--gold-dark);
+      background: rgba(184, 122, 20, 0.08);
+      border: 1px solid rgba(184, 122, 20, 0.2);
+      white-space: nowrap;
+    }
+
+    .process-badge::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold-primary);
     }
 
     .process-step-num {
       display: inline-block;
-      font-size: 0.75rem;
+      font-size: 0.7rem;
       font-weight: 500;
       letter-spacing: 0.16em;
       color: var(--gold-dark);
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1.5px solid rgba(184, 122, 20, 0.35);
+      margin-bottom: 6px;
+      opacity: 0.85;
     }
 
     .process-card h3 {
       font-family: var(--font-display);
-      font-size: 1.02rem;
+      font-size: 1.08rem;
       font-weight: 500;
       color: var(--text-primary);
       margin-bottom: 8px;
@@ -1600,19 +1919,36 @@
     .articles-more {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-size: 0.88rem;
+      gap: 9px;
+      padding: 11px 22px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 8px 20px rgba(20, 19, 17, 0.05);
+      font-size: 0.86rem;
       font-weight: 500;
+      color: var(--text-primary);
+      text-decoration: none;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition), gap var(--transition);
+    }
+
+    .articles-more span[aria-hidden="true"] {
       color: var(--gold-dark);
-      padding-bottom: 4px;
-      border-bottom: 1px solid rgba(184, 122, 20, 0.35);
-      transition: color var(--transition), border-color var(--transition), gap var(--transition);
+      transition: transform var(--transition), color var(--transition);
     }
 
     .articles-more:hover {
-      color: var(--text-primary);
-      border-color: var(--text-primary);
+      background: var(--bg-dark-accent);
+      color: #ffffff;
+      border-color: var(--bg-dark-accent);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(20, 19, 17, 0.14);
       gap: 12px;
+    }
+
+    .articles-more:hover span[aria-hidden="true"] {
+      color: var(--gold-light);
+      transform: translateX(2px);
     }
 
     .articles-grid {
@@ -2067,8 +2403,8 @@
 
     .footer-grid {
       display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 48px;
+      grid-template-columns: 1.35fr 0.9fr 1.05fr 1.15fr;
+      gap: 40px;
       padding-bottom: 48px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -2293,7 +2629,14 @@
       }
 
       .process-steps {
+        --process-gap: 20px;
         grid-template-columns: repeat(2, 1fr);
+        gap: 24px var(--process-gap);
+      }
+
+      .process-step:nth-child(2) .process-node-wrap::after,
+      .process-step:nth-child(3) .process-node-wrap::before {
+        display: none;
       }
 
       .articles-grid {
@@ -2394,37 +2737,89 @@
       }
 
       .services-menu {
-        gap: 10px;
-      }
-
-      .service-menu-item {
-        padding: 12px 13px;
-        gap: 8px;
-        border-radius: var(--radius-sm);
-      }
-
-      .srv-meta h3 {
-        font-size: 0.84rem;
+        display: none;
       }
 
       .services-preview {
-        min-height: 330px;
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        min-height: 0;
+        height: 290px;
+        border-radius: var(--radius-md);
+      }
+
+      .services-preview::-webkit-scrollbar {
+        display: none;
+      }
+
+      .service-preview-card {
+        position: relative;
+        inset: auto;
+        flex: 0 0 100%;
+        width: 100%;
+        height: 100%;
+        opacity: 1 !important;
+        transform: none !important;
+        pointer-events: auto !important;
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
       }
 
       .preview-caption {
-        inset: auto 12px 12px 12px;
-        padding: 16px;
-        border-radius: 14px;
+        inset: auto auto 14px 14px;
+        width: fit-content;
+        max-width: calc(100% - 28px);
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: rgba(18, 17, 15, 0.58);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
       }
 
-      .preview-caption h4 {
-        font-size: 1.02rem;
-        margin-bottom: 6px;
+      .preview-tag {
+        display: block;
+        margin-bottom: 0;
+        font-size: 0.72rem;
+        letter-spacing: 0.05em;
+        color: #f5f3ee;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
 
+      .preview-caption h4,
       .preview-caption p {
-        font-size: 0.8rem;
-        line-height: 1.6;
+        display: none;
+      }
+
+      .services-slider-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 2px;
+      }
+
+      .slider-dot {
+        width: 7px;
+        height: 7px;
+        padding: 0;
+        border: none;
+        border-radius: 999px;
+        background: rgba(26, 25, 23, 0.2);
+        cursor: pointer;
+        transition: width 0.25s ease, background 0.25s ease;
+      }
+
+      .slider-dot.is-active {
+        width: 22px;
+        background: var(--gold-primary);
       }
 
       .projects-grid {
@@ -2456,10 +2851,36 @@
 
       .process-steps {
         grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .process-node-wrap {
+        display: none;
       }
 
       .articles-grid {
         grid-template-columns: 1fr;
+      }
+
+      .office-tabs {
+        padding: 12px 16px;
+        gap: 12px;
+      }
+
+      .office-tab-group {
+        gap: 8px;
+      }
+
+      .office-tab-label {
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        justify-content: center;
+        border-radius: 999px;
+      }
+
+      .office-tab-label span {
+        display: none;
       }
 
       .office-panels {
@@ -2467,8 +2888,31 @@
       }
 
       .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 20px;
+      }
+
+      .footer-grid > div:first-child,
+      .footer-grid > div:last-child {
+        grid-column: 1 / -1;
+        text-align: center;
+      }
+
+      .footer-grid > div:first-child .brand {
+        justify-content: center;
+      }
+
+      .footer-grid > div:first-child .footer-desc {
+        margin-inline: auto;
+      }
+
+      .footer-grid > div:last-child .footer-links {
+        align-items: center;
+      }
+
+      .footer-bottom {
+        justify-content: center;
+        text-align: center;
       }
     }
 
@@ -3014,6 +3458,13 @@
               </figcaption>
             </figure>
           </div>
+
+          <div class="services-slider-dots" aria-label="Navigasi Slide Layanan">
+            <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Slide 1: Bangun Rumah Tinggal" aria-current="true"></button>
+            <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2: Bangun Villa &amp; Resort"></button>
+            <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3: Bangun Hotel &amp; Komersial"></button>
+            <button type="button" class="slider-dot" data-slide="3" aria-label="Slide 4: Renovasi &amp; Finishing Interior"></button>
+          </div>
         </div>
       </div>
     </section>
@@ -3269,28 +3720,92 @@
         </div>
 
         <div class="process-steps">
-          <div class="process-card">
-            <span class="process-step-num">TAHAP 01</span>
-            <h3>Survei &amp; Konsultasi</h3>
-            <p>Kunjungan lokasi, pengukuran lahan, serta diskusi kebutuhan ruang dan target anggaran Anda.</p>
+          <div class="process-step">
+            <div class="process-node-wrap" aria-hidden="true">
+              <span class="process-node"></span>
+            </div>
+            <div class="process-card" data-step="01">
+              <span class="process-snake" aria-hidden="true"></span>
+              <div class="process-card-top">
+                <span class="process-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <span class="process-badge">Gratis Survei</span>
+              </div>
+              <span class="process-step-num">TAHAP 01</span>
+              <h3>Survei &amp; Konsultasi</h3>
+              <p>Kunjungan lokasi, pengukuran lahan, serta diskusi kebutuhan ruang dan target anggaran Anda.</p>
+            </div>
           </div>
 
-          <div class="process-card">
-            <span class="process-step-num">TAHAP 02</span>
-            <h3>Gambar Kerja &amp; RAB</h3>
-            <p>Penyusunan denah teknis, spesifikasi material, serta penawaran biaya yang rinci dan transparan.</p>
+          <div class="process-step">
+            <div class="process-node-wrap" aria-hidden="true">
+              <span class="process-node"></span>
+            </div>
+            <div class="process-card" data-step="02">
+              <span class="process-snake" aria-hidden="true"></span>
+              <div class="process-card-top">
+                <span class="process-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                  </svg>
+                </span>
+                <span class="process-badge">RAB Transparan</span>
+              </div>
+              <span class="process-step-num">TAHAP 02</span>
+              <h3>Gambar Kerja &amp; RAB</h3>
+              <p>Penyusunan denah teknis, spesifikasi material, serta penawaran biaya yang rinci dan transparan.</p>
+            </div>
           </div>
 
-          <div class="process-card">
-            <span class="process-step-num">TAHAP 03</span>
-            <h3>Eksekusi Konstruksi</h3>
-            <p>Pengerjaan fisik oleh tim tukang ahli dengan pengawasan kualitas ketat dan update berkala.</p>
+          <div class="process-step">
+            <div class="process-node-wrap" aria-hidden="true">
+              <span class="process-node"></span>
+            </div>
+            <div class="process-card" data-step="03">
+              <span class="process-snake" aria-hidden="true"></span>
+              <div class="process-card-top">
+                <span class="process-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z" />
+                    <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" />
+                    <path d="M4 15v-3a6 6 0 0 1 6-6h0" />
+                    <path d="M14 6h0a6 6 0 0 1 6 6v3" />
+                  </svg>
+                </span>
+                <span class="process-badge">Update Berkala</span>
+              </div>
+              <span class="process-step-num">TAHAP 03</span>
+              <h3>Eksekusi Konstruksi</h3>
+              <p>Pengerjaan fisik oleh tim tukang ahli dengan pengawasan kualitas ketat dan update berkala.</p>
+            </div>
           </div>
 
-          <div class="process-card">
-            <span class="process-step-num">TAHAP 04</span>
-            <h3>Serah Terima &amp; Garansi</h3>
-            <p>Pemeriksaan akhir bersama klien hingga tuntas dan pemberian garansi pemeliharaan resmi.</p>
+          <div class="process-step is-finale">
+            <div class="process-node-wrap" aria-hidden="true">
+              <span class="process-node"></span>
+            </div>
+            <div class="process-card" data-step="04">
+              <span class="process-snake" aria-hidden="true"></span>
+              <div class="process-card-top">
+                <span class="process-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </span>
+                <span class="process-badge">Garansi Resmi</span>
+              </div>
+              <span class="process-step-num">TAHAP 04</span>
+              <h3>Serah Terima &amp; Garansi</h3>
+              <p>Pemeriksaan akhir bersama klien hingga tuntas dan pemberian garansi pemeliharaan resmi.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -3555,7 +4070,7 @@
 
             <div class="office-tabs">
               <div class="office-tab-group" role="tablist" aria-label="Tampilan Kantor">
-                <label for="office-tab-photo" class="office-tab-label">
+                <label for="office-tab-photo" class="office-tab-label" aria-label="Foto Kantor" title="Foto Kantor">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
                     <circle cx="9" cy="9" r="2" />
@@ -3564,7 +4079,7 @@
                   <span>Foto Kantor</span>
                 </label>
 
-                <label for="office-tab-map" class="office-tab-label">
+                <label for="office-tab-map" class="office-tab-label" aria-label="Lokasi Maps" title="Lokasi Maps">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                     <circle cx="12" cy="10" r="3" />
@@ -3640,7 +4155,7 @@
         </div>
 
         <div>
-          <h3 class="footer-heading">Navigasi</h3>
+          <h3 class="footer-heading">Menu</h3>
           <ul class="footer-links">
             <li><a href="#home">Beranda</a></li>
             <li><a href="#about">Tentang Kami</a></li>
@@ -3660,6 +4175,17 @@
             <li><a href="#services">Renovasi &amp; Finishing Interior</a></li>
           </ul>
         </div>
+
+        <div>
+          <h3 class="footer-heading">Kantor &amp; Kontak</h3>
+          <ul class="footer-links">
+            <li>Jl. Kemang Raya No. 48, Jakarta Selatan</li>
+            <li>Area: Jabodetabek, Bandung &amp; Bali</li>
+            <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+            <li><a href="mailto:halo@yasakarsa.id">halo@yasakarsa.id</a></li>
+            <li>Senin – Sabtu, 08.00 – 17.00 WIB</li>
+          </ul>
+        </div>
       </div>
 
       <div class="footer-bottom">
@@ -3676,6 +4202,53 @@
     };
     window.addEventListener('scroll', toggleNavbarBg, { passive: true });
     toggleNavbarBg();
+
+    // Mobile Services Slider Dots Sync
+    const servicesPreview = document.querySelector('.services-preview');
+    const sliderDots = document.querySelectorAll('.services-slider-dots .slider-dot');
+
+    if (servicesPreview && sliderDots.length) {
+      const setActiveDot = (index) => {
+        sliderDots.forEach((dot, i) => {
+          const active = i === index;
+          dot.classList.toggle('is-active', active);
+          if (active) {
+            dot.setAttribute('aria-current', 'true');
+          } else {
+            dot.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      sliderDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          const index = Number(dot.dataset.slide) || 0;
+          servicesPreview.scrollTo({
+            left: index * servicesPreview.clientWidth,
+            behavior: 'smooth',
+          });
+          setActiveDot(index);
+        });
+      });
+
+      let scrollRaf;
+      servicesPreview.addEventListener(
+        'scroll',
+        () => {
+          if (scrollRaf) cancelAnimationFrame(scrollRaf);
+          scrollRaf = requestAnimationFrame(() => {
+            const width = servicesPreview.clientWidth;
+            if (!width) return;
+            const index = Math.min(
+              sliderDots.length - 1,
+              Math.max(0, Math.round(servicesPreview.scrollLeft / width))
+            );
+            setActiveDot(index);
+          });
+        },
+        { passive: true }
+      );
+    }
   </script>
 </body>
 </html>
